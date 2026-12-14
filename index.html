@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gaurav | Trade With Gaurav</title>
+<meta name="claude:search" content="Cinematic portfolio for Gaurav of Trade With Gaurav, a trader and content creator. A 3D field of rising market bars animates behind the page and the camera flies through it as you scroll. Includes a journey timeline, stats, and clickable cards for Instagram, YouTube, Telegram and his strategy that open detail panels. Dark glass style, similar to a premium fintech landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#f4f2ec;--card:rgba(255,255,255,.86);--bd:rgba(0,0,0,.12);--text:#0b1512;--muted:#34423e;--a:#0c7a59;--b:#9c6c12;--c:#4656c0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0f14;--card:rgba(10,16,22,.68);--bd:rgba(255,255,255,.14);--text:#ffffff;--muted:#cdd9d5;--a:#5fe3ba;--b:#f0cc86;--c:#a3b2ff}}
+:root[data-theme="dark"]{--bg:#0a0f14;--card:rgba(10,16,22,.68);--bd:rgba(255,255,255,.14);--text:#ffffff;--muted:#cdd9d5;--a:#5fe3ba;--b:#f0cc86;--c:#a3b2ff}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;overflow-x:hidden}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+.shade{position:fixed;inset:0;z-index:1;pointer-events:none;background:linear-gradient(color-mix(in srgb,var(--bg) 52%,transparent),color-mix(in srgb,var(--bg) 30%,transparent)),radial-gradient(ellipse at 50% 30%,transparent 30%,var(--bg) 100%);opacity:.9}
+nav,main,footer{position:relative;z-index:2}
+nav{position:fixed;top:calc(env(safe-area-inset-top,0px) + 14px);left:50%;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:22px;padding:8px 8px 8px 22px;border:1px solid var(--bd);border-radius:999px;background:var(--card);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);width:min(92vw,620px);justify-content:space-between}
+nav b{letter-spacing:.14em;font-size:.82rem}nav b i{color:var(--a);font-style:normal}
+nav .m{display:flex;gap:18px;font-size:.88rem}nav .m a{color:var(--muted);text-decoration:none;transition:.2s}nav .m a:hover{color:var(--text)}
+@media(max-width:520px){nav .m{display:none}}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;font:700 .92rem inherit;text-decoration:none;border:1px solid var(--bd);color:var(--text);background:var(--card);backdrop-filter:blur(12px);cursor:pointer;transition:transform .25s ease,box-shadow .3s,border-color .3s;will-change:transform}
+.btn.p{background:linear-gradient(135deg,var(--a),var(--b));color:#0b1612;border:0}
+.btn:hover{box-shadow:0 12px 40px color-mix(in srgb,var(--a) 35%,transparent)}
+section{padding:110px 6vw;max-width:1180px;margin:auto}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:140px}
+.eyebrow{font-size:.78rem;letter-spacing:.3em;color:var(--a);text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--a)}
+h1{font-size:clamp(2.9rem,9.5vw,7.4rem);line-height:.98;letter-spacing:-.045em;margin:22px 0 22px;font-weight:700}
+h1 em{text-shadow:none;font-style:normal;background:linear-gradient(100deg,var(--a),var(--b) 60%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1,h2,.lead,.sub,.eyebrow{text-shadow:0 2px 26px color-mix(in srgb,var(--bg) 90%,transparent)}.lead{max-width:540px;color:var(--muted);font-size:1.12rem}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.scroll{position:absolute;bottom:34px;left:6vw;color:var(--muted);font-size:.78rem;letter-spacing:.25em;display:flex;align-items:center;gap:12px}
+.scroll::after{content:"";width:1px;height:42px;background:linear-gradient(var(--a),transparent);animation:dr 2s infinite}
+@keyframes dr{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border:1px solid var(--bd);border-radius:26px;background:var(--card);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);overflow:hidden}
+.stats div{padding:30px 26px;border-right:1px solid var(--bd)}
+.stats b{display:block;font-size:2.6rem;letter-spacing:-.04em;line-height:1.1}
+.stats span{color:var(--muted);font-size:.9rem}
+h2{font-size:clamp(2rem,5.5vw,3.8rem);letter-spacing:-.035em;line-height:1.05;margin:0 0 14px}
+.sub{color:var(--muted);max-width:520px;margin:0 0 44px}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;counter-reset:s}
+.st{border:1px solid var(--bd);border-radius:22px;padding:26px;background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);position:relative}
+.st::before{counter-increment:s;content:"0" counter(s);font-size:.8rem;color:var(--b);letter-spacing:.2em}
+.st h3{margin:8px 0 6px;font-size:1.3rem}.st p{margin:0;color:var(--muted);font-size:.95rem}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.bc{grid-column:span 2;min-height:230px;border:1px solid var(--bd);border-radius:26px;padding:26px;background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);cursor:pointer;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transition:transform .35s,border-color .3s;text-align:left;color:var(--text);font-family:inherit}
+.bc.w{grid-column:span 4}
+.bc::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--a) 22%,transparent),transparent 70%);opacity:0;transition:opacity .3s}
+.bc:hover{transform:translateY(-6px);border-color:var(--a)}.bc:hover::before{opacity:1}
+.bc>*{position:relative}
+.bc .ic{font-size:2rem}.bc h3{margin:0;font-size:1.6rem;letter-spacing:-.02em}.bc p{margin:4px 0 0;color:var(--muted);font-size:.93rem}
+.bc .ar{position:absolute;top:22px;right:24px;width:40px;height:40px;border-radius:50%;border:1px solid var(--bd);display:grid;place-items:center;transition:.3s}
+.bc:hover .ar{background:var(--a);color:#0b1612;transform:rotate(45deg)}
+@media(max-width:760px){.bc,.bc.w{grid-column:span 6;min-height:170px}}
+.note{margin-top:34px;font-size:.82rem;color:var(--muted);border-left:2px solid var(--b);padding:6px 16px}
+#md{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:20px;background:color-mix(in srgb,var(--bg) 55%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);opacity:0;pointer-events:none;transition:opacity .35s}
+#md.o{opacity:1;pointer-events:auto}
+#md .bx{width:min(94vw,520px);border:1px solid var(--bd);border-radius:28px;padding:34px;background:var(--bg);box-shadow:0 30px 90px rgba(0,0,0,.4);transform:translateY(40px) scale(.94);transition:transform .5s cubic-bezier(.2,.9,.2,1);position:relative}
+#md.o .bx{transform:none}
+#md h3{font-size:2rem;margin:6px 0 10px;letter-spacing:-.03em}#md p{color:var(--muted);margin:0 0 24px}
+#md .x{position:absolute;top:16px;right:18px;background:none;border:0;color:var(--muted);font-size:1.8rem;cursor:pointer}
+.rv{opacity:0;transform:translateY(46px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+footer{text-align:center;padding:80px 6vw 70px;color:var(--muted);font-size:.85rem}
+footer h2{color:var(--text)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas><div class="shade"></div>
+<nav><b>TRADE WITH <i>GAURAV</i></b><div class="m"><a href="#journey">Journey</a><a href="#channels">Channels</a></div><a class="btn p mg" href="https://t.me/tradewithgaurav13" target="_blank" rel="noopener">Join Telegram</a></nav>
+<main>
+<section class="hero">
+  <div class="eyebrow">Trader · Content Creator · India</div>
+  <h1>Learning the markets <em>in public.</em></h1>
+  <p class="lead">I’m Gaurav. I started trading in April 2026 and became profitable in seven months. Follow along as I trade live, share signals and teach what I learn.</p>
+  <div class="row"><a class="btn p mg" href="https://youtube.com/@tradewithgaurav13" target="_blank" rel="noopener">Watch me live</a><a class="btn mg" href="#channels">Explore channels</a></div>
+  <div class="scroll">SCROLL</div>
+</section>
+<section class="rv"><div class="stats"><div><b>7 mo</b><span>From first trade to profitable</span></div><div><b>Apr ’26</b><span>Where it all started</span></div><div><b>TopG</b><span>Strategy learned from Atul Sir</span></div><div><b>3</b><span>Platforms, one community</span></div></div></section>
+<section id="journey" class="rv">
+  <h2>The journey so far</h2><p class="sub">No shortcuts. Just learning, discipline and honest review.</p>
+  <div class="tl">
+    <div class="st"><h3>Day one</h3><p>April 2026. I placed my first trades and learned fast that excitement without a plan is expensive.</p></div>
+    <div class="st"><h3>Finding a system</h3><p>I learned the TopG strategy from Atul Sir of TopG Trader and built habits around rules and risk.</p></div>
+    <div class="st"><h3>Profitable</h3><p>After seven months of practice and patience, the process started to pay off.</p></div>
+    <div class="st"><h3>Sharing it</h3><p>Live sessions, daily content and Telegram signals, so you can learn from my path.</p></div>
+  </div>
+</section>
+<section id="channels" class="rv">
+  <h2>Choose your channel</h2><p class="sub">Tap a card to see more.</p>
+  <div class="bento">
+    <button class="bc w" data-k="yt"><span class="ar">↗</span><div class="eyebrow">Live</div><div><h3>YouTube</h3><p>Live trading sessions and breakdowns</p></div></button>
+    <button class="bc" data-k="ig"><span class="ar">↗</span><div class="eyebrow">Content</div><div><h3>Instagram</h3><p>Daily content and reels</p></div></button>
+    <button class="bc" data-k="tg"><span class="ar">↗</span><div class="eyebrow">Community</div><div><h3>Telegram</h3><p>Signals and updates</p></div></button>
+    <button class="bc w" data-k="st"><span class="ar">↗</span><div class="eyebrow">Strategy</div><div><h3>My strategy</h3><p>What I learned and how I apply it</p></div></button>
+  </div>
+  <div class="note">Trading involves risk and you can lose money. Everything shared is for education only and is not investment advice.</div>
+</section>
+</main>
+<footer><h2>Let’s grow together.</h2><div class="row" style="justify-content:center"><a class="btn p mg" href="https://t.me/tradewithgaurav13" target="_blank" rel="noopener">Join Telegram</a><a class="btn mg" href="https://www.instagram.com/tradewithgaurav._" target="_blank" rel="noopener">Instagram</a></div><p style="margin-top:40px">© 2026 Trade With Gaurav · Built with Claude</p></footer>
+<div id="md"><div class="bx"><button class="x" id="mx" aria-label="Close">×</button><div class="eyebrow" id="me"></div><h3 id="mt"></h3><p id="mp"></p><a class="btn p" id="ml" target="_blank" rel="noopener"></a></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var cs=getComputedStyle(document.documentElement),V=function(n){return cs.getPropertyValue(n).trim()};
+var BG=V('--bg'),A=V('--a'),B=V('--b');
+var I={yt:['Live','YouTube','I go live and trade in front of you. Real market, real decisions, real lessons, including the mistakes.','https://youtube.com/@tradewithgaurav13','Open the channel'],
+ig:['Content','Instagram','Daily trading content, quick lessons and reels so you keep learning every day.','https://www.instagram.com/tradewithgaurav._','Follow @tradewithgaurav._'],
+tg:['Community','Telegram','My trade signals and updates, shared with the community. They are educational only, so always manage your own risk.','https://t.me/tradewithgaurav13','Join the channel'],
+st:['Strategy','My strategy','I learned the TopG strategy from Atul Sir of TopG Trader. I focus on clear rules, strict risk control and patience, and I review every trade.',null,null]};
+var md=document.getElementById('md');
+function op(k){var d=I[k];document.getElementById('me').textContent=d[0];document.getElementById('mt').textContent=d[1];document.getElementById('mp').textContent=d[2];var l=document.getElementById('ml');if(d[3]){l.href=d[3];l.textContent=d[4]+' →';l.style.display='inline-flex'}else l.style.display='none';md.classList.add('o')}
+function cl(){md.classList.remove('o')}
+document.querySelectorAll('.bc').forEach(function(b){b.onclick=function(){op(b.dataset.k)};b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.setProperty('--mx',(e.clientX-r.left)+'px');b.style.setProperty('--my',(e.clientY-r.top)+'px')})});
+document.getElementById('mx').onclick=cl;md.onclick=function(e){if(e.target===md)cl()};addEventListener('keydown',function(e){if(e.key==='Escape')cl()});
+document.querySelectorAll('.mg').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.3)+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})});
+var io=new IntersectionObserver(function(e){e.forEach(function(a){if(a.isIntersecting){a.target.classList.add('on');io.unobserve(a.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var cv=document.getElementById('gl'),ren=new THREE.WebGLRenderer({canvas:cv,antialias:true});ren.setPixelRatio(Math.min(devicePixelRatio,1.75));
+var sc=new THREE.Scene();sc.background=new THREE.Color(BG);sc.fog=new THREE.Fog(BG,14,38);
+var cam=new THREE.PerspectiveCamera(55,1,.1,100);
+sc.add(new THREE.AmbientLight(0xffffff,.55));var dl=new THREE.DirectionalLight(0xffffff,.95);dl.position.set(6,12,8);sc.add(dl);
+var pa=new THREE.PointLight(new THREE.Color(A),1.3,30);pa.position.set(-8,5,0);sc.add(pa);var pb=new THREE.PointLight(new THREE.Color(B),1.3,30);pb.position.set(8,5,-6);sc.add(pb);
+var N=22,S=1.1,geo=new THREE.BoxGeometry(.78,1,.78);geo.translate(0,.5,0);
+var im=new THREE.InstancedMesh(geo,new THREE.MeshStandardMaterial({roughness:.45,metalness:.25}),N*N);sc.add(im);
+var dm=new THREE.Object3D(),ca=new THREE.Color(A),cb=new THREE.Color(B),cc=new THREE.Color();
+function up(t){var k=0;for(var i=0;i<N;i++)for(var j=0;j<N;j++){var x=(i-N/2)*S,z=(j-N/2)*S,w=Math.sin(x*.45+t*.8)*.5+Math.cos(z*.4-t*.6)*.5,h=.5+(1-j/N)*3.4+w*.9+Math.max(0,Math.sin((i+j)*.7+t))*.25;
+dm.position.set(x,0,z);dm.scale.set(1,Math.max(.15,h),1);dm.updateMatrix();im.setMatrixAt(k,dm.matrix);var m=Math.min(1,h/4.4);cc.copy(ca).lerp(cb,m*m);im.setColorAt(k,cc);k++}
+im.instanceMatrix.needsUpdate=true;im.instanceColor.needsUpdate=true}
+function rs(){var w=innerWidth,h=innerHeight;ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+addEventListener('resize',rs);rs();
+var mx=0,my=0,p=0,sp=0,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function an(ms){requestAnimationFrame(an);var t=rm?0:ms*.001;
+p=Math.max(0,Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)));sp+=(p-sp)*.06;
+var pt=innerWidth<innerHeight,zf=pt?1.35:1;
+cam.position.set(Math.sin(sp*3)*3+mx*1.6,(9-sp*5.2)*(pt?1.1:1)-my*.8,(15-sp*13)*zf);
+cam.lookAt(0,1.6,-4-sp*6);up(t);ren.render(sc,cam)}
+an(0);
+})();
+</script>
+</body>
+</html>
